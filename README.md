@@ -1,6 +1,10 @@
 # Paperlift for macOS
 
-I like writing on printouts. Paperlift brings my handwritten notes and highlights back to the original PDF from a phone photo. The text stays selectable and the page keeps its original size.
+I prefer to print out research papers and read them with a pen in hand. By the time I finish, the margins are full of notes. When I open the PDF on my computer, none of them are there.
+
+I built Paperlift because I was tired of copying those notes back by hand.
+
+Take a photo of a marked-up page. Paperlift finds the matching page in the original PDF and adds your handwriting and highlights as annotations. The text stays selectable and the page size stays the same.
 
 [Watch the 9-second comparison](Paperlift.mp4) · Version 0.3.9 · Local processing
 
