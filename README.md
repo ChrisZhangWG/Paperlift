@@ -14,9 +14,21 @@ Take a photo of a marked-up page. Paperlift finds the matching page in the origi
 
 [Watch the 9-second comparison](Paperlift.mp4) · Demo recorded with 0.3.9 · Local processing
 
-## What’s new in 0.3.11
+## Import and review in 0.3.13
 
-Paperlift can now use the paper edges to correct a tilted photo when the first match is weak. It checks the printed text before accepting the page and goes back to the full photo to pick up notes near the edges. Local alignment also helps with curved paper.
+The interface is now in English. Drop the original PDF on the left and photos of your marked pages on the right. Either order works. Each side has its own path field, so you can paste a whole set of photo paths at once.
+
+![Paperlift showing separate drop areas and path fields for one PDF and multiple photos](images/import.png)
+
+In Finder, select the photos and press **⌥⌘C** to copy their paths. Paste them into **Photo paths** and click **Add**.
+
+The review window shows the matched page and each mark Paperlift found. Hold Space to compare with the photo. Uncheck anything you want to leave out before saving.
+
+![Reviewing two sample photos in Paperlift, with individual controls for handwriting and highlights](images/review.png)
+
+## Matching tilted pages
+
+Paperlift can use the paper edges to correct a tilted photo when the first match is weak. It checks the printed text before accepting the page and goes back to the full photo to pick up notes near the edges. Local alignment also helps with curved paper.
 
 I tested two phone photos with an extra 27° of rotation and a 15% change in edge width. Version 0.3.10 could not find either page. Version 0.3.11 found both and exported the notes. This was a controlled test on the same two photos. Very blurry strokes and black ink directly over printed letters can still be hard to separate.
 
