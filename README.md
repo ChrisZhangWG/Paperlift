@@ -1,3 +1,5 @@
+<img align="right" src="images/Paperlift.png" width="112" alt="Paperlift icon">
+
 # Paperlift for macOS
 
 I prefer to print out research papers and read them with a pen in hand. By the time I finish, the margins are full of notes. When I open the PDF on my computer, none of them are there.
@@ -10,7 +12,13 @@ Take a photo of a marked-up page. Paperlift finds the matching page in the origi
 
 *The full page, before and after.* On the left is a simulated printout. On the right is the PDF exported by Paperlift. Both highlights, both margin notes and the underline are back on the page.
 
-[Watch the 9-second comparison](Paperlift.mp4) · Version 0.3.9 · Local processing
+[Watch the 9-second comparison](Paperlift.mp4) · Demo recorded with 0.3.9 · Local processing
+
+## What’s new in 0.3.11
+
+Paperlift can now use the paper edges to correct a tilted photo when the first match is weak. It checks the printed text before accepting the page and goes back to the full photo to pick up notes near the edges. Local alignment also helps with curved paper.
+
+I tested two phone photos with an extra 27° of rotation and a 15% change in edge width. Version 0.3.10 could not find either page. Version 0.3.11 found both and exported the notes. This was a controlled test on the same two photos. Very blurry strokes and black ink directly over printed letters can still be hard to separate.
 
 ## What you get
 

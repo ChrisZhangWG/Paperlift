@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+<title>Paperlift</title>
+<defs>
+<linearGradient id="ink" x2=".35" y2="1"><stop stop-color="#344452"/><stop offset="1" stop-color="#101923"/></linearGradient>
+<linearGradient id="paper" x2=".3" y2="1"><stop stop-color="#fffef8"/><stop offset=".8" stop-color="#fffdf5"/><stop offset="1" stop-color="#d3d7d9"/></linearGradient>
+<linearGradient id="fold" x1=".8" x2=".25" y2="1"><stop stop-color="#fff086"/><stop offset=".42" stop-color="#ffdf37"/><stop offset="1" stop-color="#f8af09"/></linearGradient>
+<filter id="shadow" x="-25%" y="-25%" width="150%" height="160%"><feDropShadow dx="0" dy="12" stdDeviation="13" flood-opacity=".26"/></filter>
+<path id="tile" d="M382 100H642C850 100 924 174 924 382V642C924 850 850 924 642 924H382C174 924 100 850 100 642V382C100 174 174 100 382 100Z"/>
+</defs>
+<use href="#tile" fill="url(#ink)" filter="url(#shadow)"/>
+<use href="#tile" stroke="#fff" stroke-opacity=".16" stroke-width="4" fill="none"/>
+<g transform="rotate(-7 512 512)">
+<path d="M322 219H710Q762 219 762 271V536Q762 587 726 626L597 755Q558 795 501 795H322Q266 795 266 739V275Q266 219 322 219Z" fill="url(#paper)" filter="url(#shadow)"/>
+<path d="M304 590Q447 556 632 563L611 645Q433 638 293 671Z" fill="#ffdf3d"/>
+<path d="M323 454C354 345 535 268 641 323C749 379 641 531 491 539C447 540 433 498 479 490C578 472 656 388 606 369C539 343 429 389 368 471C343 504 310 497 323 454Z" fill="#14212d"/>
+<path d="M513 390C532 393 531 407 522 429L407 701C395 735 342 719 353 684C385 591 440 477 480 407Q493 384 513 390Z" fill="#14212d"/>
+<path d="M488 795C588 774 513 600 641 598C701 597 742 584 762 536Q762 586 726 626L597 755Q557 796 488 795Z" fill="url(#fold)" filter="url(#shadow)"/>
+</g></svg>
