@@ -1,10 +1,35 @@
 # Paperlift for macOS
 
-I like writing on printouts. I also want to find those notes when I open the PDF again. Paperlift matches a phone photo to a page in the original PDF and adds my handwriting as annotations. The text stays selectable, and the page stays the same size.
-
-![Phone photos and PDF exports showing handwritten vocabulary, a Chinese margin note and six lines above a chapter heading](demo.gif)
+I like writing on printouts. Paperlift brings my handwritten notes and highlights back to the original PDF from a phone photo. The text stays selectable and the page keeps its original size.
 
 [Watch the 9-second comparison](Paperlift.mp4) · Version 0.3.9 · Local processing
+
+## What you get
+
+### Handwriting in your own words
+
+The vocabulary notes below the last paragraph stay in my handwriting. The phone photo is on the left and the exported PDF is on the right.
+
+![Handwritten English vocabulary and Chinese notes below a paragraph, on paper and in the PDF](images/notes.png)
+
+### Highlights you can select
+
+The yellow and green marks become native PDF highlights over the original text. I ran two simulated sample pages through Paperlift and verified four highlight annotations in the exported PDF. The text on both pages stayed unchanged.
+
+![Simulated yellow and green highlighter strokes on the left and the actual PDF annotations over the same words on the right](images/highlights.png)
+
+### Notes that fit the margin
+
+This note ran past the PDF boundary. Paperlift moved it inward so the first character fits without stretching the handwriting or changing the page size.
+
+![A phone photo and PDF export showing the complete handwritten note in the left margin](images/margin.png)
+
+<details>
+<summary>Watch the handwriting comparison inline</summary>
+
+![Phone photos and PDF exports showing vocabulary, a margin note and six lines above a chapter heading](demo.gif)
+
+</details>
 
 ## How it works
 
@@ -18,4 +43,4 @@ The clips compare crops from two phone photos with the exported PDFs. In *I Capt
 
 Both photos matched the intended page. Across the two documents, all 84 pages retained their dimensions and text. All 56 existing annotations were retained. These checks cover document preservation. Faint strokes can still disappear, and fragments of print can be picked up as ink. Review the preview before saving.
 
-This repository is a demo. It contains only the comparison and this overview. The books, original photos, app and source code are kept private.
+This repository contains the demo images, video and overview. The books, original photos, app and source code are kept private.
