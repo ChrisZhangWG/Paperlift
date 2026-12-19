@@ -6,6 +6,10 @@ I built Paperlift because I was tired of copying those notes back by hand.
 
 Take a photo of a marked-up page. Paperlift finds the matching page in the original PDF and adds your handwriting and highlights as annotations. The text stays selectable and the page size stays the same.
 
+![Full-page comparison of a simulated marked-up printout and the actual PDF export, with two highlights, two margin notes and an underline](images/full-page.png)
+
+*The full page, before and after.* On the left is a simulated printout. On the right is the PDF exported by Paperlift. Both highlights, both margin notes and the underline are back on the page.
+
 [Watch the 9-second comparison](Paperlift.mp4) · Version 0.3.9 · Local processing
 
 ## What you get
