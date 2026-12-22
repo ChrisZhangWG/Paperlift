@@ -2,6 +2,8 @@
 
 # Paperlift for macOS
 
+Bring your handwritten notes back to PDF.
+
 I prefer to print out research papers and read them with a pen in hand. By the time I finish, the margins are full of notes. When I open the PDF on my computer, none of them are there.
 
 I built Paperlift because I was tired of copying those notes back by hand.
@@ -14,17 +16,23 @@ Take a photo of a marked-up page. Paperlift finds the matching page in the origi
 
 [Watch the 9-second comparison](Paperlift.mp4) · Demo recorded with 0.3.9 · Local processing
 
-## Import and review in 0.3.13
+## From paper to PDF in 0.4.0
 
-The interface is now in English. Drop the original PDF on the left and photos of your marked pages on the right. Either order works. Each side has its own path field, so you can paste a whole set of photo paths at once.
+### Open local files
 
-![Paperlift showing separate drop areas and path fields for one PDF and multiple photos](images/import.png)
+In Finder, select the original PDF and press **⌥⌘C** to copy its path. Paste it into **PDF path** and press Return. Copy the paths of your JPG or PNG photos the same way. Paste one per line into **Photo paths** and press **⌘ Return**. You can also use the file pickers.
 
-In Finder, select the photos and press **⌥⌘C** to copy their paths. Paste them into **Photo paths** and click **Add**.
+![The two path fields for the original PDF and marked-up photos](images/import.png)
 
-The review window shows the matched page and each mark Paperlift found. Hold Space to compare with the photo. Uncheck anything you want to leave out before saving.
+### Review the marks
 
-![Reviewing two sample photos in Paperlift, with individual controls for handwriting and highlights](images/review.png)
+Paperlift matches each photo to a PDF page. Use **Review flagged** to jump to pages that need attention. Hold Space to compare the preview with the photo. Correct the page number if needed and uncheck any marks you want to leave out.
+
+![Two sample photos with ten marks in the review screen. The first page shows two highlights and three ink annotations.](images/review.png)
+
+### Save to the original
+
+Choose **Save to original**. Paperlift makes a local backup before updating the PDF at the same path. If a note needs to move inward or shrink to fit the margin, Paperlift asks you to confirm. Use **Undo save** to restore the previous version.
 
 ## Matching tilted pages
 
@@ -58,12 +66,6 @@ This note ran past the PDF boundary. Paperlift moved it inward so the first char
 ![Phone photos and PDF exports showing vocabulary, a margin note and six lines above a chapter heading](demo.gif)
 
 </details>
-
-## How it works
-
-1. Open a PDF and add photos of marked pages.
-2. Review the matched pages and choose which marks to keep.
-3. Export a copy. Notes outside the PDF boundary can move inward or shrink proportionally.
 
 ## What I checked
 
