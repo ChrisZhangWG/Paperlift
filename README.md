@@ -9,16 +9,27 @@ Take a photo of a page you marked up on paper. Paperlift finds the matching page
 ![A simulated photo beside the actual PDF output with two highlights, two handwritten notes and an underline](images/full-page.png)
 
 <p align="center">
-  <a href="Paperlift.mp4">Watch the 9-second comparison</a> · <a href="images/review.png">See the review screen</a>
+  <a href="Paperlift.mp4">Watch the 9-second comparison</a>
 </p>
 
-### Review before you save
+### What’s new in Paperlift 0.4.1 for macOS
 
-Check the page match, hold Space to compare it with the photo, and choose which marks to keep. Paperlift processes files locally and makes a backup before updating the original PDF.
+Choose one PDF on the left and add several photos on the right. Click **Match pages & extract notes** once to process them all.
+
+Paperlift now checks how printed lines line up across different parts of a curved page. This helps keep printed text out of your handwritten notes.
+
+Hold Space to compare the PDF with the photo. To exclude several marks at once, drag across them in the right panel and press Delete. Click **Undo** to restore them.
+
+<p align="center">
+  <a href="images/import.png"><img src="images/import.png" width="48%" alt="One PDF and two photos ready to process together"></a>
+  <a href="images/review.png"><img src="images/review.png" width="48%" alt="Two marks selected for removal in the review panel"></a>
+</p>
+
+Paperlift processes files locally and makes a backup before updating the original PDF.
 
 ### Platforms
 
-- macOS · Desktop app
+- macOS · Desktop app 0.4.1
 - Windows 11 x64 · In testing. Matching, review, saving and undo passed on sample files. Smart App Control blocked the unsigned standalone EXE on the test PC.
 
 *Demo only. The app and source code are private.*
